@@ -1,0 +1,6 @@
+<dependency>
+    <groupId>dev.invi</groupId>
+    <artifactId>NVault</artifactId>
+    <version>0.0.1</version>
+    <scope>provided</scope>
+</dependency>
